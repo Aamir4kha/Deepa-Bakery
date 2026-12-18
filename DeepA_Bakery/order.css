@@ -1,0 +1,174 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: brown;
+  background: #fff8f3;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px max(5%, 28px);
+  background: brown;
+  color: #fff;
+}
+
+.brand {
+  color: #fff;
+  text-decoration: none;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.back-link {
+  color: #fff;
+  text-decoration: none;
+  border: 1px solid #fff9;
+  padding: 8px 12px;
+  border-radius: 7px;
+}
+
+.orders-page {
+  max-width: 950px;
+  margin: 36px auto;
+  padding: 0 20px;
+}
+
+.orders-page > h1 {
+  margin-bottom: 22px;
+  color: brown;
+}
+
+.orders-grid {
+  display: grid;
+  gap: 18px;
+}
+
+.order-card,
+.empty-state {
+  background: #fff;
+  border: 1px solid #f0ddd3;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #4b210d12;
+  padding: 18px;
+}
+
+.order-card__top,
+.product-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.order-card__top {
+  padding-bottom: 14px;
+  border-bottom: 1px solid #f1e5df;
+}
+
+.order-number {
+  display: block;
+  font-weight: 700;
+  font-size: 17px;
+}
+
+time,
+.product-row p,
+.delivery-address {
+  color: #755b50;
+  font-size: 14px;
+}
+
+.product-row {
+  align-items: center;
+  padding: 16px 0;
+}
+
+.product-row img {
+  width: 76px;
+  height: 76px;
+  border-radius: 9px;
+  object-fit: cover;
+}
+
+.product-row div {
+  flex: 1;
+}
+
+.product-row h2 {
+  margin: 0 0 7px;
+  font-size: 18px;
+}
+
+.product-row p {
+  margin: 4px 0;
+}
+
+.product-row strong {
+  font-size: 18px;
+  white-space: nowrap;
+}
+
+.delivery-address {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.status {
+  align-self: start;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 13px;
+  background: #fff1c9;
+  color: #805a00;
+}
+
+.status--confirmed,
+.status--delivered {
+  background: #dff6e4;
+  color: #176a31;
+}
+
+.status--baking {
+  background: #e7edff;
+  color: #344b99;
+}
+
+.status--out-for-delivery {
+  background: #e4f4ff;
+  color: #106482;
+}
+
+.status--cancelled {
+  background: #ffe3e3;
+  color: brown;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 42px 20px;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 15px;
+  border-radius: 7px;
+  background: #bd501f;
+  color: #fff;
+  text-decoration: none;
+}
+
+@media (max-width: 540px) {
+  .product-row {
+    flex-wrap: wrap;
+  }
+  .product-row strong {
+    margin-left: auto;
+  }
+}

@@ -1,0 +1,251 @@
+@import url('https://fonts.googleapis.com/css2?family=Miniver&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #f9f9f9;
+  color: #333;
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0 16px 40px;
+}
+
+.site-header {
+  background: brown;
+  box-shadow: 0 2px 8px #0002;
+  margin: 0 -16px 28px;
+}
+
+.site-nav {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  margin: auto;
+  max-width: 1200px;
+  padding: 15px 24px;
+}
+
+.site-logo {
+  color: #fff;
+  font-size: 22px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.site-links {
+  align-items: center;
+  display: flex;
+  gap: 8px;
+}
+
+.site-links > a {
+  border-radius: 20px;
+  color: #fff;
+  font-size: 14px;
+  padding: 8px 12px;
+  text-decoration: none;
+}
+
+.site-links > a:hover {
+  background: orange;
+  color: brown;
+}
+
+.site-cart {
+  position: relative;
+}
+
+.site-cart span {
+  background: red;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 11px;
+  font-weight: bold;
+  min-width: 18px;
+  padding: 2px 5px;
+  position: absolute;
+  right: -6px;
+  top: -8px;
+  text-align: center;
+}
+
+@media (max-width: 760px) {
+  .site-nav {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .site-links {
+    flex-wrap: wrap;
+  }
+  .site-links > a {
+    padding: 5px 8px;
+  }
+}
+
+.cart-title {
+  color: brown;
+  font-size: 26px;
+  margin: 28px 0 20px;
+  text-align: center;
+}
+
+.cart-table {
+  background: #fff;
+  border-collapse: collapse;
+  box-shadow: 0 2px 6px rgba(0,0,0,.1);
+  margin: 20px auto;
+  max-width: 900px;
+  width: 100%;
+}
+
+.cart-table th,
+.cart-table td {
+  border: 1px solid #ddd;
+  font-size: 14px;
+  padding: 10px;
+  text-align: center;
+}
+
+.cart-table th {
+  background: #ffe0cc;
+  color: brown;
+}
+
+.checkout-image {
+  border-radius: 4px;
+  height: auto;
+  width: 60px;
+}
+
+.checkout-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,.1);
+  margin: 20px auto;
+  max-width: 500px;
+  padding: 30px;
+  width: 100%;
+}
+
+.card-heading {
+  align-items: flex-start;
+  display: flex;
+  gap: 18px;
+  justify-content: space-between;
+  margin-bottom: 18px;
+  text-align: left;
+}
+
+.checkout-card h2,
+.payment-section h3 {
+  color: brown;
+  margin: 0 0 8px;
+}
+
+.muted {
+  color: #666;
+  margin: 0;
+}
+
+address {
+  font-style: normal;
+  line-height: 1.6;
+  text-align: left;
+}
+
+.address-form {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  text-align: left;
+}
+
+.address-form label {
+  font-weight: bold;
+  margin-top: 7px;
+}
+
+.address-form input {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  padding: 10px;
+  width: 100%;
+}
+
+.form-grid {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: 1fr 1fr;
+}
+
+.primary-button,
+.secondary-button {
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+  padding: 10px 16px;
+}
+
+.primary-button {
+  background: orange;
+  color: brown;
+  margin-top: 16px;
+  transition: .3s;
+  width: 100%;
+}
+
+.primary-button:hover {
+  background: brown;
+  color: #fff;
+}
+
+.secondary-button {
+  background: brown;
+  color: #fff;
+  transition: .3s;
+}
+
+.secondary-button:hover {
+  background: orange;
+  color: brown;
+}
+
+.payment-section {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.payment-section label {
+  display: block;
+  margin-top: 8px;
+}
+
+.payment-section input {
+  width: auto;
+}
+
+.hidden {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 0 10px 30px;
+  }
+  .cart-table th,
+  .cart-table td {
+    padding: 6px;
+  }
+  .checkout-card {
+    padding: 20px;
+  }
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}

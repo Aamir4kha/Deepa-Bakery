@@ -1,0 +1,222 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f9f9f9;
+  color: #333;
+}
+
+.navbar {
+  background: brown;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar .logo,
+.navbar .nav-menu li a {
+  color: #fff;
+}
+
+.navbar .logo {
+  font-size: 24px;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  align-items: center;
+}
+
+.nav-menu a {
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.logout-btn {
+  background: orange;
+  color: brown !important;
+  padding: 6px 12px;
+  border-radius: 5px;
+  transition: .3s;
+}
+
+.logout-btn:hover {
+  background: brown;
+  color: #fff !important;
+}
+
+.account-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 16px;
+  min-height: 80vh;
+}
+
+.account-card {
+  background: #fff;
+  width: 100%;
+  max-width: 500px;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,.1);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.profile-card h1,
+.account-card h2 {
+  color: brown;
+  margin-bottom: 8px;
+}
+
+.profile-card > p,
+.muted {
+  color: #666;
+}
+
+.card-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: flex-start;
+  margin-bottom: 18px;
+  text-align: left;
+}
+
+address {
+  font-style: normal;
+  line-height: 1.6;
+  text-align: left;
+}
+
+.address-form {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  text-align: left;
+}
+
+.address-form label {
+  margin-top: 7px;
+  font-weight: bold;
+}
+
+.address-form input {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  padding: 10px;
+  width: 100%;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.primary-button,
+.secondary-button {
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+  padding: 10px 16px;
+}
+
+.primary-button {
+  background: orange;
+  color: brown;
+  margin-top: 16px;
+  transition: .3s;
+}
+
+.primary-button:hover {
+  background: brown;
+  color: #fff;
+}
+
+.secondary-button {
+  background: brown;
+  color: #fff;
+  transition: .3s;
+}
+
+.secondary-button:hover {
+  background: orange;
+}
+
+.message {
+  border-radius: 6px;
+  margin-bottom: 20px;
+  padding: 12px;
+}
+
+.message.success {
+  background: #d9f3df;
+  color: #176329;
+}
+
+.message.error {
+  background: #ffe1e1;
+  color: #a41919;
+}
+
+.dashboard-section ul {
+  list-style: none;
+  text-align: left;
+}
+
+.dashboard-section li + li {
+  margin-top: 10px;
+}
+
+.dashboard-section a {
+  display: block;
+  background: brown;
+  border-radius: 6px;
+  color: #fff;
+  font-weight: bold;
+  padding: 10px;
+  text-decoration: none;
+}
+
+.dashboard-section a:hover {
+  background: orange;
+  color: #fff;
+}
+
+.hidden {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 14px;
+  }
+  
+  .nav-menu {
+    gap: 10px;
+  }
+  
+  .navbar .logo {
+    font-size: 19px;
+  }
+  
+  .account-card {
+    padding: 20px;
+  }
+  
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
